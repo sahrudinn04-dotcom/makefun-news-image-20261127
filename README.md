@@ -18,7 +18,7 @@ Every story on the page was first reported on Friday 27 November 2026.
 | Lead | New Zealand vote ends in deadlock — final count leaves both blocs at 65 seats; the Opportunity Party holds the balance of power | AP / Elections NZ / WSJ | 27 Nov 2026 |
 | Defence | Japan's $350bn defence plan — five-year spending misses the 2% GDP goal | Reuters | 27 Nov 2026 |
 | Economy | Black Friday's inflation squeeze — shoppers still set to outspend last year | Reuters | 27 Nov 2026 |
-| Markets | Tobacco takeover talk lifts shares — Altria weighs an all-cash bid for Imperial Brands | Reuters | 27 Nov 2026 |
+| Markets | Oil nears month high — Brent holds near high as Hormuz tanker attacks continue | Reuters | 27 Nov 2026 |
 | Sport | Sandpapergate forum rules out blame — Cricket Australia inquiry will not name anyone | Reuters | 27 Nov 2026 |
 
 ## How it works
